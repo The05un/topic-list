@@ -29,7 +29,6 @@ string s;
 
 struct fhqtreap {
     int ls, rs;
-    int key;
     char val;
     int siz;
     int rev;
@@ -92,9 +91,8 @@ int merge(int l, int r) {
     }
 }
 
-void add(char c, int id) {
+void add(char c) {
     tr[++cnt] = {};
-    tr[cnt].key = id;
     tr[cnt].val = c;
     tr[cnt].siz = 1;
     tr[cnt].pri = (f64)rand() / RAND_MAX;
@@ -125,7 +123,7 @@ void solve() {
     cin >> s;
     init();
     for (int i = 0; i < n; ++i) {
-        add(s[i], i);
+        add(s[i]);
     }
     for (int i = 1; i <= m; ++i) {
         int a, b;
