@@ -126,11 +126,11 @@ int findroot(int x) {
     return x;
 }
 
-void split(int x, int y) {
-    makeroot(x);
-    acc(y);
-    splay(y);
-}
+// void split(int x, int y) {
+//     makeroot(x);
+//     acc(y);
+//     splay(y);
+// }
 
 void link(int x, int y) {
     makeroot(x);
