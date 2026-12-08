@@ -109,7 +109,7 @@ void splay(int x) {
 }
 
 void acc(int x) {
-    for (int y = 0; x != 0; y = x, x = tr[x].fa) {
+    for (int y = 0; x; y = x, x = tr[x].fa) {
         splay(x);
         tr[x].rs = y;
         up(x);
