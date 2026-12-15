@@ -108,7 +108,6 @@ void solve() {
         int a, b, c;
         cin >> a >> b >> c;
         addEdge(a, b, c);
-        addEdge(b, a, c);
     }
     dijkstra();
 }
